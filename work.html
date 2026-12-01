@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมัครสมาชิก</title>
+</head>
+<body>
+    <h1>สมัครสมาชิก</h1>
+    <p>กรุณากรอกข้อมูลให้ครบถ้วน ช่องที่มี * หมายถึงจำเป็นต้องกรอก</p>
+    <form>
+            <fieldset>
+                 <legend>ข้อมูลส่วนตัว</legend>
+                <p>
+                <label for="firstname">ชื่อ*:</label><br>
+                <input type="text" id="firstname" name="firstname" placeholder="กรอก  ชื่อ"
+                    required pattern="[A-Za-zก-๙\s]+"
+                    title="ใช้ได้เฉพาะ ตัวอักษร A-Z, a-z, ก-๙ และช่องว่าง">
+                </p>   
+                <p>
+                <label for="lastname">นามสกุล*:</label><br>
+                <input type="text" id="lastname" name="lastname" placeholder="กรอก  นามสกุล"
+                    required pattern="[A-Za-zก-๙\s]+"
+                    title="ใช้ได้เฉพาะ ตัวอักษร A-Z, a-z, ก-๙ และช่องว่าง">
+                </p>
+                <p>
+                    <label for="dob">วันเกิด*:</label><br>
+                    <input type="date" id="dob" name="dob" required>
+                </p>
+                <p>
+                    <label for="gender">เพศ*:</label><br>
+                    <select id="gender" name="gender" required>
+                        <option value="">-- กรุณาเลือกเพศ --</option>
+                        <option value="male">ชาย</option>
+                        <option value="female">หญิง</option>
+                        <option value="other">อื่น ๆ</option>
+                    </select>
+                    </p>
+                <p>
+                    <label for="email">อีเมล*:</label><br>
+                    <input type="email" id="email" name="email" 
+                        placeholder="กรอกอีเมล"
+                        required>
+                </p>
+                <p>
+                <label for="country">ประเทศ*:</label><br>
+                <select id="country" name="country" required>
+                    <option value="">-- กรุณาเลือกประเทศ --</option>
+                    <option value="thailand">ประเทศไทย</option>
+                    <option value="usa">สหรัฐอเมริกา</option>
+                    <option value="uk">สหราชอาณาจักร</option>
+                    <option value="japan">ญี่ปุ่น</option>
+                    <option value="china">จีน</option>
+                </select>
+                    </p>
+                <p>
+                    <label for="password">รหัสผ่าน*:</label><br>
+                    <input type="password" id="password" name="password" 
+                        placeholder="กรอกรหัสผ่าน"
+                        required minlength="8"
+                        title="รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร">
+                </p>
+                <p>
+                    <label for="confirm_password">ยืนยันรหัสผ่าน*:</label><br>
+                    <input type="password" id="confirm_password" name="confirm_password" 
+                        placeholder="กรอกยืนยันรหัสผ่าน"
+                        required minlength="8"
+                        title="รหัสผ่านต้องมีความยาวอย่างน้อย 8 ตัวอักษร"> 
+                
+            </fieldset>
+
+    </form>
+</body>
+</html>
